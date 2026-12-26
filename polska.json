@@ -1,0 +1,41 @@
+{
+  "nacja": {
+    "nazwa": "Polska",
+    "rzeczownik": "Polacy",
+    "przymiotnik": "polski",
+    "wladca": "Kazimierz Wielki",
+    "tytul": "Król",
+    "cechy": ["rolnicza", "militarna"],
+    "stolica": "Kraków"
+  },
+  "miasta": [
+    "Kraków", "Gniezno", "Poznań", "Warszawa", "Gdańsk", "Wrocław", "Lublin", "Sandomierz",
+    "Toruń", "Płock", "Szczecin", "Łódź", "Kalisz", "Opole", "Zamość", "Białystok",
+    "Katowice", "Bydgoszcz", "Przemyśl", "Częstochowa", "Kielce", "Radom", "Rzeszów", "Olsztyn",
+    "Malbork", "Wieliczka", "Tarnów", "Kołobrzeg", "Elbląg", "Legnica", "Gdynia", "Łęczyca",
+    "Sieradz", "Włocławek", "Chełm", "Cieszyn", "Bielsko", "Gliwice", "Nowy Sącz", "Zakopane"
+  ],
+  "wodzowie": [
+    "Jan III Sobieski", "Jan Zamoyski", "Stefan Czarniecki", "Stanisław Żółkiewski",
+    "Jan Karol Chodkiewicz", "Tadeusz Kościuszko", "Józef Poniatowski", "Jan Henryk Dąbrowski",
+    "Józef Piłsudski", "Władysław Anders"
+  ],
+  "uczeni": [
+    "Mikołaj Kopernik", "Maria Skłodowska-Curie", "Jan Heweliusz", "Ignacy Łukasiewicz",
+    "Marian Rejewski", "Stefan Banach"
+  ],
+  "jednostki": [
+    {
+      "nazwa": "Husaria", "zastepuje": "Knight", "zloty_wiek": true,
+      "zmiany": {"atak": 5, "koszt": 80}
+    },
+    {
+      "nazwa": "Kosynierzy", "zastepuje": "Musketman",
+      "zmiany": {"atak": 3, "obrona": 3, "koszt": 50, "surowce": []}
+    },
+    {
+      "nazwa": "Dywizjon 303", "zastepuje": "Fighter",
+      "zmiany": {"atak": 6, "obrona": 5}
+    }
+  ]
+}
