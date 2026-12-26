@@ -253,7 +253,7 @@ def zrob_grafike(gra, cel, dane, ikony):
         obraz = grafika.portret(flc, 2, czerwien)
         x = ikony[klucz] % IKON_W_RZEDZIE * KRATKA + 1
         y = ikony[klucz] // IKON_W_RZEDZIE * KRATKA + 1
-        kratka = set(arkusz.crop((x, y, x + 32, y + 32)).getdata())
+        kratka = set(arkusz.crop((x, y, x + 32, y + 32)).tobytes())
         assert len(kratka) == 1, f"Kratka {ikony[klucz]} w units_32.pcx jest zajęta"
         arkusz = grafika.wklej(arkusz, obraz, x, y, 32, 254)
         if klucz in ("PRTO_Husaria", "PRTO_Kosynierzy"):
