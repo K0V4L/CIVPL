@@ -1,41 +1,133 @@
 {
-  "nacja": {
-    "nazwa": "Polska",
-    "rzeczownik": "Polacy",
-    "przymiotnik": "polski",
-    "wladca": "Kazimierz Wielki",
-    "tytul": "Król",
-    "cechy": ["rolnicza", "militarna"],
-    "stolica": "Kraków"
+  "scenariusz": {
+    "tytul": "Polska",
+    "opis": "Zwykła gra Conquests z Polską zamiast Bizancjum. Stolica: Kraków. Jednostki specjalne: Husaria, Kosynierzy i Dywizjon 303."
   },
+  "zastepuje": {
+    "klucz": "RACE_BYZANTINES",
+    "portret": "x2_Theodora",
+    "jednostka": "Dromon",
+    "zwykla_jednostka": "Galley"
+  },
+  "nacja": {
+    "klucz": "RACE_POLSKA",
+    "nazwa": "Poland",
+    "rzeczownik": "Poles",
+    "przymiotnik": "Polish",
+    "wladca": "Kazimierz Wielki",
+    "tytul": "King",
+    "portret": "x2_Charles_V",
+    "klucz_krola": "PRTO_Kazimierz",
+    "cechy": [
+      "rolnicza",
+      "militarna"
+    ],
+    "technologie": [
+      "Pottery",
+      "Warrior Code"
+    ],
+    "agresja": 0
+  },
+  "pierwsza_wolna_ikona": 207,
   "miasta": [
-    "Kraków", "Gniezno", "Poznań", "Warszawa", "Gdańsk", "Wrocław", "Lublin", "Sandomierz",
-    "Toruń", "Płock", "Szczecin", "Łódź", "Kalisz", "Opole", "Zamość", "Białystok",
-    "Katowice", "Bydgoszcz", "Przemyśl", "Częstochowa", "Kielce", "Radom", "Rzeszów", "Olsztyn",
-    "Malbork", "Wieliczka", "Tarnów", "Kołobrzeg", "Elbląg", "Legnica", "Gdynia", "Łęczyca",
-    "Sieradz", "Włocławek", "Chełm", "Cieszyn", "Bielsko", "Gliwice", "Nowy Sącz", "Zakopane"
+    "Kraków",
+    "Gniezno",
+    "Poznań",
+    "Warszawa",
+    "Gdańsk",
+    "Wrocław",
+    "Lublin",
+    "Sandomierz",
+    "Toruń",
+    "Płock",
+    "Szczecin",
+    "Łódź",
+    "Kalisz",
+    "Opole",
+    "Zamość",
+    "Białystok",
+    "Katowice",
+    "Bydgoszcz",
+    "Przemyśl",
+    "Częstochowa",
+    "Kielce",
+    "Radom",
+    "Rzeszów",
+    "Olsztyn",
+    "Malbork",
+    "Wieliczka",
+    "Tarnów",
+    "Kołobrzeg",
+    "Elbląg",
+    "Legnica",
+    "Gdynia",
+    "Łęczyca",
+    "Sieradz",
+    "Włocławek",
+    "Chełm",
+    "Cieszyn",
+    "Bielsko",
+    "Gliwice",
+    "Nowy Sącz",
+    "Zakopane"
   ],
   "wodzowie": [
-    "Jan III Sobieski", "Jan Zamoyski", "Stefan Czarniecki", "Stanisław Żółkiewski",
-    "Jan Karol Chodkiewicz", "Tadeusz Kościuszko", "Józef Poniatowski", "Jan Henryk Dąbrowski",
-    "Józef Piłsudski", "Władysław Anders"
+    "Jan III Sobieski",
+    "Jan Zamoyski",
+    "Stefan Czarniecki",
+    "Stanisław Żółkiewski",
+    "Jan Karol Chodkiewicz",
+    "Tadeusz Kościuszko",
+    "Józef Poniatowski",
+    "Jan Henryk Dąbrowski",
+    "Józef Piłsudski",
+    "Władysław Anders"
   ],
   "uczeni": [
-    "Mikołaj Kopernik", "Maria Skłodowska-Curie", "Jan Heweliusz", "Ignacy Łukasiewicz",
-    "Marian Rejewski", "Stefan Banach"
+    "Mikołaj Kopernik",
+    "Maria Skłodowska-Curie",
+    "Jan Heweliusz",
+    "Ignacy Łukasiewicz",
+    "Marian Rejewski",
+    "Stefan Banach"
   ],
   "jednostki": [
     {
-      "nazwa": "Husaria", "zastepuje": "Knight", "zloty_wiek": true,
-      "zmiany": {"atak": 5, "koszt": 80}
+      "nazwa": "Husaria",
+      "klucz": "PRTO_Husaria",
+      "zastepuje": "Knight",
+      "zloty_wiek": true,
+      "zmiany": {
+        "atak": 5,
+        "koszt": 80
+      },
+      "animacja": "Husaria",
+      "ikona_duza": "art\\civilopedia\\icons\\units\\Husaria lg.pcx",
+      "ikona_mala": "art\\civilopedia\\icons\\units\\Husaria sm.pcx"
     },
     {
-      "nazwa": "Kosynierzy", "zastepuje": "Musketman",
-      "zmiany": {"atak": 3, "obrona": 3, "koszt": 50, "surowce": []}
+      "nazwa": "Kosynierzy",
+      "klucz": "PRTO_Kosynierzy",
+      "zastepuje": "Musketman",
+      "zmiany": {
+        "atak": 3,
+        "surowce": []
+      },
+      "animacja": "Kosynierzy",
+      "ikona_duza": "art\\civilopedia\\icons\\units\\Kosynierzy lg.pcx",
+      "ikona_mala": "art\\civilopedia\\icons\\units\\Kosynierzy sm.pcx"
     },
     {
-      "nazwa": "Dywizjon 303", "zastepuje": "Fighter",
-      "zmiany": {"atak": 6, "obrona": 5}
+      "nazwa": "Dywizjon 303",
+      "klucz": "PRTO_Dywizjon_303",
+      "zastepuje": "Fighter",
+      "zmiany": {
+        "atak": 6,
+        "obrona": 3
+      },
+      "animacja": "Fighter",
+      "ikona_duza": "art\\civilopedia\\icons\\units\\41fighterlarge.pcx",
+      "ikona_mala": "art\\civilopedia\\icons\\units\\41fightersmall.pcx"
     }
   ]
 }

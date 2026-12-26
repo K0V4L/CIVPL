@@ -1,0 +1,71 @@
+;   ____________________________________________ POLSKA _____________________________________________
+
+#RACE_POLSKA
+^Polacy są narodem $LINK<rolniczym i militarnym=GCON_Strengths>. Zaczynają grę, znając
+$LINK<Pottery=TECH_Pottery> i $LINK<Warrior Code=TECH_Warrior_Code>. Budują $LINK<Husarię=PRTO_Husaria> zamiast
+$LINK<Knight=PRTO_Knight>, $LINK<Kosynierów=PRTO_Kosynierzy> zamiast $LINK<Musketman=PRTO_Musketman>
+i $LINK<Dywizjon 303=PRTO_Dywizjon_303> zamiast $LINK<Fighter=PRTO_Fighter>.
+^
+^Za początek państwa polskiego uważa się chrzest Mieszka I w 966 roku. Jego syn, Bolesław Chrobry, został w 1025 roku
+pierwszym królem Polski. Po okresie rozbicia dzielnicowego kraj zjednoczył Władysław Łokietek, a jego syn,
+{Kazimierz Wielki}, wzmocnił go zamkami, prawem i handlem. W 1364 roku założył w Krakowie uniwersytet. Mówi się o nim,
+że zastał Polskę drewnianą, a zostawił murowaną.
+#DESC_RACE_POLSKA
+^
+^
+^W 1410 roku wojska polskie i litewskie pokonały zakon krzyżacki pod Grunwaldem, a w 1569 roku unia lubelska
+utworzyła Rzeczpospolitą Obojga Narodów, jedno z największych państw ówczesnej Europy. W 1683 roku król Jan III Sobieski
+przyszedł z odsieczą oblężonemu Wiedniowi.
+^    Pod koniec XVIII wieku Rosja, Prusy i Austria podzieliły kraj między siebie. Nie pomogła Konstytucja 3 maja
+z 1791 roku ani powstanie Tadeusza Kościuszki z 1794 roku. Polska wróciła na mapę w 1918 roku. W 1939 roku napadły na nią
+Niemcy i Związek Radziecki, a polscy żołnierze walczyli dalej na wielu frontach. W 1989 roku kraj odzyskał demokrację.
+
+#PRTO_Kazimierz
+^
+^
+^Kazimierz Wielki jest królem $LINK<Polaków=RACE_POLSKA> w trybie Regicide
+($LINK<Short Game Mode=GCON_Short_Game_Modes>).
+#DESC_PRTO_Kazimierz
+^
+^
+^Kazimierz III Wielki panował w latach 1333-1370 i był ostatnim królem Polski z dynastii Piastów.
+
+#PRTO_Husaria
+^
+^
+^[Husaria] to polska ciężka jazda. Atakuje silniej niż $LINK<Knight=PRTO_Knight> i jak inne szybkie jednostki
+[wycofuje się] z przegrywanej walki, chyba że walczy z inną szybką jednostką.
+^
+^Miasto musi mieć $LINK<żelazo=GOOD_Iron> i $LINK<konie=GOOD_Horses> wśród
+$LINK<surowców strategicznych=GCON_ResourcesS>. Zwycięstwo Husarii może rozpocząć polski złoty wiek.
+#DESC_PRTO_Husaria
+^
+^
+^Husaria była przez ponad sto lat najgroźniejszą jazdą w tej części Europy. Jej znakiem rozpoznawczym były skrzydła
+z piór i długie kopie. Zwyciężała pod Kircholmem w 1605 roku i pod Kłuszynem w 1610 roku, a w 1683 roku wzięła udział
+w wielkiej szarży pod Wiedniem.
+
+#PRTO_Kosynierzy
+^
+^
+^[Kosynierzy] bronią się tak dobrze jak $LINK<Musketman=PRTO_Musketman>, ale mocniej atakują i nie potrzebują
+$LINK<saletry=GOOD_Saltpeter>.
+#DESC_PRTO_Kosynierzy
+^
+^
+^Kosynierzy byli chłopską piechotą uzbrojoną w kosy osadzone na sztorc. Zasłynęli w bitwie pod Racławicami
+4 kwietnia 1794 roku, gdy w czasie powstania kościuszkowskiego zdobyli rosyjskie armaty.
+
+#PRTO_Dywizjon_303
+^
+^
+^[Dywizjon 303] ma silniejszy atak i obronę niż $LINK<Fighter=PRTO_Fighter> i wykonuje te same
+$LINK<misje powietrzne=GCON_Air_Missions>.
+^
+^Miasto musi mieć $LINK<ropę=GOOD_Oil> wśród $LINK<surowców strategicznych=GCON_ResourcesS>.
+#DESC_PRTO_Dywizjon_303
+^
+^
+^Dywizjon 303 imienia Tadeusza Kościuszki był polską jednostką myśliwską w brytyjskich siłach powietrznych. W bitwie
+o Anglię w 1940 roku latał na myśliwcach Hawker Hurricane i należał do najskuteczniejszych dywizjonów. Później używał
+samolotów Spitfire.
